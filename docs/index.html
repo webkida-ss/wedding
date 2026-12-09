@@ -59,6 +59,9 @@
     }
 
     .sections {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+      gap: 1rem;
       margin-top: 1rem;
     }
 
@@ -70,11 +73,13 @@
       background: var(--paper);
     }
 
-    dl {
+    dl,
+    .pages {
       margin: 1rem 0 0;
     }
 
-    .detail {
+    .detail,
+    .pages li {
       padding-block: 0.625rem;
       border-top: 1px solid var(--border);
     }
@@ -92,6 +97,31 @@
 
     .pending {
       color: var(--muted);
+    }
+
+    .pages {
+      padding: 0;
+      list-style: none;
+    }
+
+    .pages a {
+      display: block;
+      padding-block: 0.25rem;
+      color: var(--cover);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--cover);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 38rem) {
+      .sections {
+        grid-template-columns: minmax(0, 1fr);
+      }
     }
   </style>
 </head>
@@ -114,6 +144,13 @@
             <dd class="pending">未入力</dd>
           </div>
         </dl>
+      </section>
+
+      <section aria-labelledby="pages-heading">
+        <h2 id="pages-heading">関連ページ</h2>
+        <ul class="pages" role="list">
+          <li><a href="打ち合わせ/打ち合わせ_20261209/議事録.html">2026年12月9日の打ち合わせ議事録</a></li>
+        </ul>
       </section>
     </main>
   </div>
