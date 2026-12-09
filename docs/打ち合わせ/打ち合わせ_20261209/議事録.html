@@ -86,6 +86,47 @@
       color: var(--muted);
     }
 
+    .deadlines {
+      margin: 0.75rem 0 0;
+    }
+
+    .deadlines > div {
+      display: grid;
+      grid-template-columns: minmax(0, 10.5rem) minmax(0, 1fr);
+      gap: 0.75rem;
+      padding-block: 0.625rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .deadlines dt {
+      font-weight: 600;
+    }
+
+    .deadlines dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .deadlines .status {
+      font-size: 0.875rem;
+      font-weight: 400;
+    }
+
+    small {
+      color: var(--muted);
+    }
+
+    .panel li + li {
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 37rem) {
+      .deadlines > div {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.25rem;
+      }
+    }
+
     ul {
       margin: 0.5rem 0 0;
       padding-inline-start: 1.25rem;
@@ -102,9 +143,95 @@
       <p><time datetime="2026-12-09">2026年12月9日</time></p>
     </header>
 
-    <div class="panel">
-      <p class="status">議事録本文は準備中です。</p>
-    </div>
+    <section class="panel" aria-labelledby="deadlines-heading">
+      <h2 id="deadlines-heading">いつまでに何をするか</h2>
+      <dl class="deadlines">
+        <div>
+          <dt><time datetime="2026-12-16">2026年12月16日</time>まで<br><span class="status">連絡予定</span></dt>
+          <dd><strong>プランナー</strong>が配席登録の手順PDFをメールで送る予定。打ち合わせで見たカレンダーと進行表も後日共有予定。<small>（音声⑤ 18:42〜18:47、音声① 33:38〜33:43、45:29）</small></dd>
+        </div>
+        <div>
+          <dt>12月中〜年明け<br><span class="status">作成・確認の目安</span></dt>
+          <dd><strong>新郎新婦</strong>はWeb招待状の下書きを作り、年明けごろプランナーに共有する。会場名、ゲストの集合時刻、挙式時刻、返信期限を確認してから送る。<small>（音声① 30:54〜31:05、32:54〜33:17）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-01-11">1月11日</time><br><span class="status">アイテム相談会</span></dt>
+          <dd><strong>新郎新婦</strong>は衣装写真、装花・ブーケ、ヘアメイクのイメージを用意する。料理や写真など気になるアイテムを相談する。開始時刻は<strong>プランナー</strong>から連絡予定。<small>（音声① 12:39〜16:36、音声⑤ 19:23）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-01-13">1月13日</time><br><span class="status">発送目標</span></dt>
+          <dd><strong>新郎新婦</strong>はプランナーの確認を受けたWeb招待状をゲストに送る。<small>（音声① 31:00〜31:05、31:40〜31:55）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-02-11">2月11日</time><br><span class="status">招待状の返信期限案</span></dt>
+          <dd><strong>ゲスト</strong>にこの日までの返信をお願いし、<strong>新郎新婦</strong>は返信状況を確認する。<small>（音声① 32:01〜32:14）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-02-20T09:00">2月20日 9:00</time><br><span class="status">打ち合わせ確定</span></dt>
+          <dd><strong>新郎新婦</strong>は来館前に、会場システムへゲストの名前と卓ごとのグループを登録する。当日は<strong>プランナー</strong>と肩書き、席の位置、会場内の動線を調整する。<small>（音声① 20:37〜21:13、音声⑤ 15:25〜16:42）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-03">3月</time><br><span class="status">最終打ち合わせ・日程調整中</span></dt>
+          <dd><strong>新郎新婦</strong>は希望のBGMをリストにする。進行・司会・BGM・ヘアメイクリハーサルを平日1日にまとめる方向で、3月1日・8日・15日の週を候補に<strong>プランナー</strong>からの連絡を待つ。楽曲を会場と二人のどちらが用意するかも当日確認する。<small>（音声① 21:26〜24:52、音声⑤ 05:38〜06:24）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-03-11">3月11日</time>まで<br><span class="status">参列美容の申込書提出</span></dt>
+          <dd><strong>新郎新婦</strong>は親族・友人の着付け、ヘアセット、メイクの希望と精算方法を確認し、申込書をプランナーへ提出する。本人精算を選ぶ方には当日現金を用意してもらう。<small>（音声① 08:25〜10:58。挙式の1か月前）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-03-11">3月11日</time>まで<br><span class="status">中間金の請求書発行予定</span></dt>
+          <dd><strong>プランナー</strong>からその時点の見積もりの約半額で請求書が発行される予定。<strong>新郎新婦</strong>は請求書で金額と振込期限を確認して入金する。<small>（音声① 27:01〜27:47）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-03-28">3月28日</time>まで<br><span class="status">最終確定・予約受付締切</span></dt>
+          <dd><strong>新郎新婦</strong>はゲスト人数と手配する商品を最終確定する。参列美容の予約・変更もこの日まで。以降は変更やキャンセルの受付が難しいとの案内。<small>（音声① 10:15〜10:25、28:07〜28:35）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-03-28">3月28日</time>ごろ<br><span class="status">ムービー提出の目安</span></dt>
+          <dd><strong>新郎新婦</strong>は自作ムービーを完成させ、会場へ送るか持参し、会場で再生できるか確認する。ペーパーアイテムは先にプロフィール部分を作り、席次・料理・ドリンクは確定後に入れる。<small>（音声⑤ 08:14〜09:33。挙式の約2週間前）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-04-03">4月3日</time>〜<time datetime="2027-04-09">4月9日</time><br><span class="status">搬入期間</span></dt>
+          <dd><strong>新郎新婦</strong>はウェルカムグッズ、ペーパーアイテムなど当日使うものを会場に送るか持参する。具体的な搬入日は会場と調整する。<small>（音声① 25:09〜26:29）</small></dd>
+        </div>
+        <div>
+          <dt><time datetime="2027-04-09">4月9日</time>まで<br><span class="status">残金振込期限</span></dt>
+          <dd><strong>新郎新婦</strong>は確定した見積もりに基づき、挙式前々日までに残金を振り込む。<small>（音声① 28:46〜29:03）</small></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="minutes" class="panel" aria-labelledby="decisions-heading">
+      <h2 id="decisions-heading">決定事項</h2>
+      <ul>
+        <li><strong>挙式</strong>　2027年4月11日、ソンブルイユのガーデンチャペルでキリスト教式。招待ゲスト全員を挙式から案内する。挙式の退場は拍手で進める。<small>（音声① 26:56、34:05〜34:56、44:26〜44:33）</small></li>
+        <li><strong>受付</strong>　芳名帳は省き、会場の受付リストを使う。お車代は親御様から渡す。ご祝儀の持ち帰りは新婦側のご両親にお願いする。<small>（音声② 04:08〜05:43、06:15〜07:02、12:10〜13:21）</small></li>
+        <li><strong>乾杯</strong>　ガーデンで行う。雨天時は披露宴会場内に変更できる。<small>（音声① 54:21〜54:45）</small></li>
+        <li><strong>披露宴</strong>　来賓挨拶・友人スピーチ・余興は現時点で予定なし。司会者がプロフィールを紹介し、ファーストバイトは二人ともビッグスプーンを使う。<small>（音声② 34:28〜34:49、37:36〜38:48、43:16〜43:22）</small></li>
+        <li><strong>結び</strong>　記念品はそれぞれが自分の親へ贈る。新郎父の代表謝辞は省き、新郎の挨拶で締める。新郎父には事前に伝える。<small>（音声④ 06:31〜06:49、07:34〜08:23）</small></li>
+        <li><strong>送賓</strong>　新郎新婦と両家の親御様の6名で行い、場所はいったんラウンジとする。<small>（音声④ 08:48〜09:14、音声⑤ 00:10〜01:54）</small></li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">4月11日当日の進行案</h2>
+      <ul>
+        <li><strong>12:00</strong> 新郎新婦が会場入り。支度と写真撮影のあと、家族対面・挙式リハーサルへ。<small>（音声② 00:17〜03:24、17:03〜19:49）</small></li>
+        <li><strong>15:15</strong> キリスト教式。挙式後はガーデンで全員の集合写真、乾杯、歓談。ゲストはその後に披露宴会場へ移動する。<small>（音声② 23:37〜25:10、29:20〜29:44）</small></li>
+        <li><strong>16:25</strong> 新郎新婦の披露宴会場への入場予定。ガーデン乾杯の進行では、披露宴は乾杯から始まる。<small>（音声② 25:10、29:36〜30:00）</small></li>
+        <li><strong>17:35ごろ</strong> お色直し後の再入場。<strong>17:55ごろ</strong> デザートの目安。続いて記念品贈呈、新郎挨拶、退場、エンドロール、送賓。<small>（音声③ 00:00〜00:05、音声④ 00:32、03:37〜04:27、06:21〜08:58）</small></li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="questions-heading">
+      <h2 id="questions-heading">次の打ち合わせで確認すること</h2>
+      <ul>
+        <li><strong>招待状・受付</strong>　進行表を見てゲストの集合・受付時刻をプランナーに確認する。受付担当者を決め、席次表を単体にするかプロフィールブックに含めるかを決める。席次が分かるものは受付で渡す。<small>（音声① 30:54〜31:05、32:20〜32:29、音声② 03:37〜03:50、05:48〜07:50）</small></li>
+        <li><strong>挙式の演出</strong>　ゲスト参加型の結婚証明書の内容、リングキッズとリングピローを検討する。リングキッズは仮で3名、出番は指輪交換の直前が候補。<small>（音声① 41:37〜42:30、49:25〜50:27、52:15〜52:26、音声② 20:00〜20:49）</small></li>
+        <li><strong>披露宴の演出</strong>　クイズは待合で回答を集め、披露宴では正解発表だけにする案。テーブルラウンドを残す前提で、ゲームの内容・時間とガーデンでの演出を詰める。<small>（音声② 30:10〜30:47、34:39〜36:51、音声④ 03:37〜04:27）</small></li>
+        <li><strong>手紙・装花・お見送り</strong>　新婦の手紙を読むか、記念品の中身と花束の有無を決める。送賓をガーデンに変える場合は、退出動線と夜間の明るさを会場に確認する。キャンドルを使う場合は装花の打ち合わせで注文する。<small>（音声④ 05:13〜07:16、音声⑤ 00:22〜01:54）</small></li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
