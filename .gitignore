@@ -1,0 +1,7 @@
+*.[mM][oO][vV]
+
+# Track the files intended for the public site.
+/*
+!/.gitignore
+!/docs/
+.DS_Store

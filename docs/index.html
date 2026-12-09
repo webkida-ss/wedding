@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>結婚式のまとめ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #edf0e8;
+      --paper: #fcfcf8;
+      --ink: #243a31;
+      --muted: #4e655b;
+      --border: #cbd6ca;
+      --cover: #234438;
+      --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+      --sans: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem / 1.75 var(--sans);
+    }
+
+    .wrapper {
+      width: min(64rem, calc(100% - 2rem));
+      margin-inline: auto;
+      padding-block: clamp(1rem, 5vw, 4rem);
+    }
+
+    .cover {
+      padding: clamp(2rem, 7vw, 5rem) clamp(1.5rem, 7vw, 4.5rem);
+      border-radius: 0.75rem;
+      background: var(--cover);
+      color: var(--paper);
+    }
+
+    h1,
+    h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 3.5rem);
+      letter-spacing: 0.06em;
+    }
+
+    h2 {
+      font-size: clamp(1.25rem, 3vw, 1.6rem);
+    }
+
+    .sections {
+      margin-top: 1rem;
+    }
+
+    section {
+      min-width: 0;
+      padding: clamp(1.25rem, 4vw, 2rem);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      background: var(--paper);
+    }
+
+    dl {
+      margin: 1rem 0 0;
+    }
+
+    .detail {
+      padding-block: 0.625rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .detail {
+      display: grid;
+      grid-template-columns: 4em minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+
+    dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .pending {
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="cover">
+      <h1>結婚式のまとめ</h1>
+    </header>
+
+    <main class="sections">
+      <section aria-labelledby="overview-heading">
+        <h2 id="overview-heading">基本情報</h2>
+        <dl>
+          <div class="detail">
+            <dt>日程</dt>
+            <dd class="pending">未入力</dd>
+          </div>
+          <div class="detail">
+            <dt>会場</dt>
+            <dd class="pending">未入力</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
