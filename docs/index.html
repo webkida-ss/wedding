@@ -4,155 +4,72 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>結婚式のまとめ</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --background: #edf0e8;
-      --paper: #fcfcf8;
-      --ink: #243a31;
-      --muted: #4e655b;
-      --border: #cbd6ca;
-      --cover: #234438;
-      --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
-      --sans: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--ink);
-      font: 1rem / 1.75 var(--sans);
-    }
-
-    .wrapper {
-      width: min(64rem, calc(100% - 2rem));
-      margin-inline: auto;
-      padding-block: clamp(1rem, 5vw, 4rem);
-    }
-
-    .cover {
-      padding: clamp(2rem, 7vw, 5rem) clamp(1.5rem, 7vw, 4.5rem);
-      border-radius: 0.75rem;
-      background: var(--cover);
-      color: var(--paper);
-    }
-
-    h1,
-    h2 {
-      margin: 0;
-      font-family: var(--serif);
-      font-weight: 600;
-      line-height: 1.4;
-    }
-
-    h1 {
-      font-size: clamp(1.75rem, 5vw, 3.5rem);
-      letter-spacing: 0.06em;
-    }
-
-    h2 {
-      font-size: clamp(1.25rem, 3vw, 1.6rem);
-    }
-
-    .sections {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-
-    section {
-      min-width: 0;
-      padding: clamp(1.25rem, 4vw, 2rem);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      background: var(--paper);
-    }
-
-    dl,
-    .pages {
-      margin: 1rem 0 0;
-    }
-
-    .detail,
-    .pages li {
-      padding-block: 0.625rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .detail {
-      display: grid;
-      grid-template-columns: 4em minmax(0, 1fr);
-      gap: 0.75rem;
-    }
-
-    dd {
-      margin: 0;
-      overflow-wrap: anywhere;
-    }
-
-    .pending {
-      color: var(--muted);
-    }
-
-    .pages {
-      padding: 0;
-      list-style: none;
-    }
-
-    .pages a {
-      display: block;
-      padding-block: 0.25rem;
-      color: var(--cover);
-      font-weight: 600;
-      overflow-wrap: anywhere;
-      text-underline-offset: 0.2em;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--cover);
-      outline-offset: 3px;
-    }
-
-    @media (max-width: 38rem) {
-      .sections {
-        grid-template-columns: minmax(0, 1fr);
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/wedding.css">
 </head>
 <body>
-  <div class="wrapper">
-    <header class="cover">
-      <h1>結婚式のまとめ</h1>
-    </header>
+  <a class="skip-link" href="#content">本文へ移動</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="wordmark" href="#content">Wedding</a>
+      <nav class="site-nav" aria-label="サイト内">
+          <a href="#roadmap-heading">準備の流れ</a>
+          <a href="#pages-heading">関連ページ</a>
+      </nav>
+    </div>
+  </header>
 
-    <main class="sections">
-      <section aria-labelledby="overview-heading">
-        <h2 id="overview-heading">基本情報</h2>
-        <dl>
-          <div class="detail">
-            <dt>日程</dt>
-            <dd class="pending">未入力</dd>
-          </div>
-          <div class="detail">
-            <dt>会場</dt>
-            <dd class="pending">未入力</dd>
-          </div>
-        </dl>
-      </section>
+  <main id="content" class="frame" tabindex="-1">
+    <section class="home-hero" aria-labelledby="home-heading">
+      <div>
+        <h1 id="home-heading">結婚式の準備</h1>
+        <a class="primary-link" href="打ち合わせ/打ち合わせ_20261209/議事録.html#deadlines-heading">期限と担当を見る</a>
+      </div>
+      <dl class="date-block">
+        <dt>結婚式当日</dt>
+        <dd>
+          <time class="event-day" datetime="2027-04-11">2027.04.11 <small>日曜日</small></time>
+          <span class="venue">ソンブルイユ</span>
+        </dd>
+      </dl>
+    </section>
 
-      <section aria-labelledby="pages-heading">
-        <h2 id="pages-heading">関連ページ</h2>
-        <ul class="pages" role="list">
-          <li><a href="打ち合わせ/打ち合わせ_20261209/議事録.html">2026年12月9日の打ち合わせ議事録</a></li>
-        </ul>
-      </section>
-    </main>
-  </div>
+    <section class="content-section" aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading">準備の流れ</h2>
+      <ol class="timeline" role="list">
+        <li>
+          <span class="when">12月〜1月</span>
+          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-invite-draft">招待状を準備</a>
+          <span class="detail">年明けに下書きを共有。1月13日の発送が目標。</span>
+        </li>
+        <li>
+          <time class="when" datetime="2027-02-20">2月20日まで</time>
+          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-seating">ゲストと配席を登録</a>
+          <span class="detail">名前と卓ごとのグループを登録して打ち合わせへ。</span>
+        </li>
+        <li>
+          <time class="when" datetime="2027-03-28">3月28日まで</time>
+          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-final">人数と手配品を確定</a>
+          <span class="detail">ムービーの提出・再生確認もこの日が目安。</span>
+        </li>
+        <li>
+          <time class="when" datetime="2027-04-11">4月11日</time>
+          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#schedule-heading">結婚式当日</a>
+          <span class="detail">挙式は15:15、披露宴会場への入場は16:25の予定。</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="content-section" aria-labelledby="pages-heading">
+      <h2 id="pages-heading">関連ページ</h2>
+      <ul class="link-list" role="list">
+        <li>
+          <a class="page-link" href="打ち合わせ/打ち合わせ_20261209/議事録.html">
+            <span>2026年12月9日の打ち合わせ議事録<br><span class="link-detail">決定事項・期限・当日の進行</span></span>
+            <span class="open" aria-hidden="true">開く →</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>
