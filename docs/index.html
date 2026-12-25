@@ -3,72 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>結婚式のまとめ</title>
-  <link rel="stylesheet" href="assets/wedding.css">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>結婚式のご案内 | Wedding Invitation</title>
+  <link rel="stylesheet" href="rsvp/sample.css">
+  <script defer src="rsvp/settings.js"></script>
+  <script defer src="rsvp/api.js"></script>
+  <script defer src="rsvp/sample.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#content">本文へ移動</a>
-  <header class="site-header">
-    <div class="frame">
-      <a class="wordmark" href="#content">Wedding</a>
-      <nav class="site-nav" aria-label="サイト内">
-          <a href="#roadmap-heading">準備の流れ</a>
-          <a href="#pages-heading">関連ページ</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="content" class="frame" tabindex="-1">
-    <section class="home-hero" aria-labelledby="home-heading">
-      <div>
-        <h1 id="home-heading">結婚式の準備</h1>
-        <a class="primary-link" href="打ち合わせ/打ち合わせ_20261209/議事録.html#deadlines-heading">期限と担当を見る</a>
-      </div>
-      <dl class="date-block">
-        <dt>結婚式当日</dt>
-        <dd>
-          <time class="event-day" datetime="2027-04-11">2027.04.11 <small>日曜日</small></time>
-          <span class="venue">ソンブルイユ</span>
-        </dd>
-      </dl>
-    </section>
-
-    <section class="content-section" aria-labelledby="roadmap-heading">
-      <h2 id="roadmap-heading">準備の流れ</h2>
-      <ol class="timeline" role="list">
-        <li>
-          <span class="when">12月〜1月</span>
-          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-invite-draft">招待状を準備</a>
-          <span class="detail">年明けに下書きを共有。1月13日の発送が目標。</span>
-        </li>
-        <li>
-          <time class="when" datetime="2027-02-20">2月20日まで</time>
-          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-seating">ゲストと配席を登録</a>
-          <span class="detail">名前と卓ごとのグループを登録して打ち合わせへ。</span>
-        </li>
-        <li>
-          <time class="when" datetime="2027-03-28">3月28日まで</time>
-          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#due-final">人数と手配品を確定</a>
-          <span class="detail">ムービーの提出・再生確認もこの日が目安。</span>
-        </li>
-        <li>
-          <time class="when" datetime="2027-04-11">4月11日</time>
-          <a class="what" href="打ち合わせ/打ち合わせ_20261209/議事録.html#schedule-heading">結婚式当日</a>
-          <span class="detail">挙式は15:15、披露宴会場への入場は16:25の予定。</span>
-        </li>
-      </ol>
-    </section>
-
-    <section class="content-section" aria-labelledby="pages-heading">
-      <h2 id="pages-heading">関連ページ</h2>
-      <ul class="link-list" role="list">
-        <li>
-          <a class="page-link" href="打ち合わせ/打ち合わせ_20261209/議事録.html">
-            <span>2026年12月9日の打ち合わせ議事録<br><span class="link-detail">決定事項・期限・当日の進行</span></span>
-            <span class="open" aria-hidden="true">開く →</span>
-          </a>
-        </li>
-      </ul>
+  <header><button type="button" id="language" lang="en">English</button></header>
+  <main class="invitation">
+    <h1>Wedding Invitation</h1>
+    <p class="date"><time datetime="2027-04-11" data-i18n="date">2027年4月11日（日）</time></p>
+    <p data-i18n="venue">ソンブルイユ</p>
+    <p id="notice" role="status" tabindex="-1">招待状を確認しています…</p>
+    <noscript>招待状を開くにはJavaScriptを有効にしてください。</noscript>
+    <button id="retry" type="button" hidden data-i18n="retry">もう一度読み込む</button>
+    <section id="guest" hidden>
+      <h2 id="name"></h2>
+      <p data-i18n="greeting">私たちの結婚式にご招待いたします</p>
+      <p data-i18n="welcome">お会いできることを楽しみにしています</p>
+      <a id="reply" class="primary" href="rsvp/index.html" data-i18n="reply">出欠を回答する</a>
+      <p class="hint" id="deadline"></p>
     </section>
   </main>
 </body>
