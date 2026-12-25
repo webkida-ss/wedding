@@ -5,49 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex, nofollow">
-  <title>出欠のご回答 | RSVP</title>
-  <link rel="stylesheet" href="sample.css">
-  <script defer src="settings.js"></script>
-  <script defer src="api.js"></script>
-  <script defer src="sample.js"></script>
+  <title>出欠のご回答 | Wedding Invitation</title>
+  <script>location.replace(location.protocol === 'file:' ? '../index.html#rsvp' : '../#rsvp');</script>
 </head>
-<body>
-  <header><button id="language" lang="en" type="button">English</button></header>
-  <main>
-    <h1>RSVP</h1>
-    <p class="date"><time datetime="2027-04-11" data-i18n="date">2027年4月11日（日）</time>　<span data-i18n="venue">ソンブルイユ</span></p>
-    <p id="notice" role="status" tabindex="-1">招待状を確認しています…</p>
-    <noscript>回答にはJavaScriptを有効にしてください。</noscript>
-    <button id="retry" type="button" hidden data-i18n="retry">もう一度読み込む</button>
-    <section id="guest" hidden>
-      <h2 id="name"></h2>
-      <p class="hint" id="deadline"></p>
-      <section id="receipt" hidden>
-        <h3 tabindex="-1" id="confirmation"></h3>
-        <p id="current"></p>
-        <button id="edit" type="button" data-i18n="edit">回答を変更する</button>
-      </section>
-      <form id="form" hidden autocomplete="off">
-        <fieldset id="fields">
-          <legend data-i18n="question">ご出欠をお知らせください</legend>
-          <div class="choices">
-            <label><input type="radio" name="attendance" value="yes" required> <span data-i18n="yes">ご出席</span></label>
-            <label><input type="radio" name="attendance" value="no" required> <span data-i18n="no">ご欠席</span></label>
-          </div>
-          <div id="diet" hidden>
-            <label for="allergy" data-i18n="allergy">食物アレルギー（任意）</label>
-            <textarea id="allergy" rows="2" maxlength="300" aria-describedby="dietNote"></textarea>
-            <small id="dietNote" data-i18n="dietNote">お食事の手配のため会場に共有します。ない場合は空欄で結構です。</small>
-          </div>
-          <label for="message" data-i18n="message">新郎新婦へのメッセージ（任意）</label>
-          <textarea id="message" rows="3" maxlength="1000"></textarea>
-          <p id="warning" role="alert" hidden></p>
-          <button class="primary" type="submit" id="send">回答を送信する</button>
-          <button type="button" hidden id="cancel" data-i18n="cancel">変更を取り消す</button>
-        </fieldset>
-      </form>
-      <a class="back" id="invitation" href="../index.html" data-i18n="back">招待状を見る</a>
-    </section>
-  </main>
-</body>
+<body><a href="../index.html#rsvp">招待状と出欠のご回答へ</a></body>
 </html>
